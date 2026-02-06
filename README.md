@@ -1,16 +1,30 @@
-## Hi there 👋
+# Asim Saru
 
-<!--
-**Student-Asim/Student-Asim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI| ML | Python, FastAPI | Scikit-learn | Tensorflow
 
-Here are some ideas to get you started:
+## Focus
+- Scalable backend systems ( AI focus)
+- REST APIs & Microservices
+- Artificial Intelligent
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+- Python, FastAPI, Tensorflow
+- MySQL
+- FastAPI
+- Git, Docker
+
+## Current
+- Working at 3dotai as a AI/ML Engineer (part time)
+- Learning about AI agents and workflows
+- Applying for entry level job and internship
+
+## Projects
+- [Project 1](https://github.com/Student-Asim/RAG_document_extractor) – Rag Document extractor
+- [Project 2](https://github.com/Student-Asim/diabetes_risk_prediction) – Diabetes Risk Prediction System
+- [Project 3](https://github.com/Student-Asim/Maths_solver_llm_finetune) – Maths solver
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/asim-saru-43baa731b/
+- Email: saruasim58@gmail.com
+
+
